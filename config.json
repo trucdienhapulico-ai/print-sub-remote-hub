@@ -1,0 +1,35 @@
+{
+  "subhub": {
+    "spreadsheet_id": "1CJTfJ2qgMt5-oNJ2bNSbqLmax3mu8MNtnVFJbUWvvXA",
+    "sheet_name": "Print_sub",
+    "sheet_id": 1006,
+    "source_hub_id": "subhub_email_daotrangktn",
+    "gsheets_account": ""
+  },
+  "master_hub": {
+    "spreadsheet_id": "1waQ_1IHs_gfORiQY1_aGRWfJqTiz3JHusVwBJ9t_uMM",
+    "print_hub_sheet": "Print_Hub",
+    "print_hub_sheet_id": 354856432,
+    "printers_sheet": "Printers",
+    "printers_sheet_id": 290629032,
+    "gsheets_account": ""
+  },
+  "gsheets_accounts": [],
+  "gdrive_accounts": [],
+  "default_printer_id": "PRN-BROTHER-USB",
+  "default_requested_by": "",
+  "printers": {},
+  "tools": {
+    "sumatra_exe": "bin/SumatraPDF.exe",
+    "edge_exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "chrome_exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "safety": {
+    "max_copies_without_force": 30,
+    "max_pages_without_force": 100
+  },
+  "paths": {
+    "jobs_dir": "jobs",
+    "history_log": "print_history.jsonl"
+  }
+}

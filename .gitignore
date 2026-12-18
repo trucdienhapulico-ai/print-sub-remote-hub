@@ -1,0 +1,18 @@
+# Machine-specific config (may contain account names, local printer mappings)
+config.local.json
+
+# Downloaded binaries (installed via setup.ps1)
+bin/
+
+# Runtime downloaded/converted print documents & local audit logs
+jobs/
+print_history.jsonl
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
+.DS_Store
+Thumbs.db

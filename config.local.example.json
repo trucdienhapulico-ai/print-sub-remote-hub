@@ -1,0 +1,26 @@
+{
+  "subhub": {
+    "gsheets_account": ""
+  },
+  "master_hub": {
+    "gsheets_account": ""
+  },
+  "gsheets_accounts": [],
+  "gdrive_accounts": [],
+  "default_printer_id": "PRN-BROTHER-USB",
+  "default_requested_by": "your_name",
+  "printers": {
+    "PRN-LOCAL-01": {
+      "printer_id": "PRN-LOCAL-01",
+      "system_name": "Tên hàng đợi máy in trong Windows (chạy Get-Printer để xem)",
+      "port": "USB001",
+      "usb_vid_pid": "",
+      "location": "Vị trí đặt máy in",
+      "default_paper": "A4",
+      "supported_papers": ["A4", "A5", "Letter"],
+      "duplex": true,
+      "color": false,
+      "host": "TEN-MAY-TINH"
+    }
+  }
+}
